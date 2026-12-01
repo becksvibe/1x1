@@ -122,11 +122,30 @@ function loadDb(id) {
 }
 let queue, idx, correct, cur, t0, locked, timer, startLevel, startMap;
 let expected, curKey, curQ, curLabel, curFull;
-const LEVELS = [
+const LEVELS = const LEVELS = [
   [0, 'Frischer Noob', '🐣'], [10, 'Plastik Bro', ''], [30, 'Düsen-Wurst', ''],
   [85, 'Zombie-Zähler', ''],  [100, 'Filament-Furzer', ''],
   [130, 'Multiplikations-Mutant', ''], [160, 'Creeper-Kneter', ''],
-  [190, 'Filament-Flechter', ''], [210, 'Plastik Profi', ''], [240, 'Spaghetti Drucker', ''], [270, 'Bald 3d-Drucker Besitzer', ''], [300, '1x1 Lurch', '']
+  [190, 'Filament-Flechter', ''], [210, 'Plastik Profi', ''], [240, 'Spaghetti Drucker', ''], [270, 'Bald 3d-Drucker Besitzer', ''], [300, 'Level 1: 1x1 Lurch', ''],
+  [330, 'Level 2: Zimtstern-Zähler', '🌟'],
+  [360, 'Level 3: Creeper-Zuckerstange', '🍬'],
+  [390, 'Level 4: Wobbly Wackelpudding', '🍮'],
+  [420, 'Level 5: Grinch-Gnom', '💚'],
+  [450, 'Level 6: Schneemann-Schubser', '⛄'],
+  [480, 'Level 7: Lebkuchen-Lurch', '🍪'],
+  [510, 'Level 8: Redstone-Rechenknecht', '🔴'],
+  [540, 'Level 9: Düsen-Rentier', '🦌'],
+  [570, 'Level 10: Wobbly Weihnachtself', '🎄'],
+  [600, 'Level 11: Plätzchen-Pixel', '🟫'],
+  [630, 'Level 12: Battle-Bus-Bummler', '🚌'],
+  [660, 'Level 13: Grinch-Grummler', '😈'],
+  [690, 'Level 14: Obsidian-Opa', '🟪'],
+  [720, 'Level 15: Filament-Tannenbaum', '🌲'],
+  [750, 'Level 16: Schlitten-Speedrunner', '🛷'],
+  [780, 'Level 17: Wunschzettel-Wizard', '📜'],
+  [810, 'Level 18: Victory-Royale-Rentier', '🏆'],
+  [840, 'Level 19: Heißdüsen-Held', '🔥'],
+  [870, 'Level 20: Christmas is coming', '🚗']
 ];
 function showLvlChip() {
   const L = lvl(db.stars), lv = LEVELS[L];
