@@ -123,19 +123,16 @@ function loadDb(id) {
 let queue, idx, correct, cur, t0, locked, timer, startLevel, startMap;
 let expected, curKey, curQ, curLabel, curFull;
 const LEVELS = [
-  [0, 'Frischer Noob', '🐣'], [10, 'Plastik Bro', ''], [30, 'Düsen-Wurst', ''],
-  [85, 'Zombie-Zähler', ''],  [100, 'Filament-Furzer', ''],
-  [130, 'Multiplikations-Mutant', ''], [160, 'Creeper-Kneter', ''],
-  [190, 'Filament-Flechter', ''], [210, 'Plastik Profi', ''], [240, 'Spaghetti Drucker', ''], [270, 'Bald 3d-Drucker Besitzer', ''], [300, 'Level 1: 1x1 Lurch', ''],
-  [330, 'Level 2: Zimtstern-Zähler', '🌟'],
-  [360, 'Level 3: Creeper-Zuckerstange', '🍬'],
-  [390, 'Level 4: Wobbly Wackelpudding', '🍮'],
-  [410, 'Level 5: Grinch-Gnom', '💚'],
-  [430, 'Level 6: Schneemann-Schubser', '⛄'],
-  [450, 'Level 7: Lebkuchen-Lurch', '🍪'],
-  [470, 'Level 8: Plätzchen-Pixel', '🟫'],
-  [490, 'Level 9: Heißdüsen-Held', '🔥'],
-  [515, 'Level 10: Böller Bruder', '🔥']
+  [25, 'Level 1: 1x1 Lurch', ''],
+  [50, 'Level 2: Plätzchen-Pixel', '🟫'],
+  [75, 'Level 3: Lebkuchen-Lurch', '🍪'],
+  [100, 'Level 4: Wobbly Wackelpudding', '🍮'],
+  [125, 'Level 5: Grinch-Gnom', '💚'],
+  [150, 'Level 6: Schneemann-Schubser', '⛄'],
+  [175, 'Level 7: Chiller', '🍪'],
+  [200, 'Level 8: Knaller Knarre', '🟫'],
+  [225, 'Level 9: Heißdüsen-Held', '🔥'],
+  [260, 'Level 10: Böller Bruder', '🔥']
 ];
 function showLvlChip() {
   const L = lvl(db.stars), lv = LEVELS[L];
